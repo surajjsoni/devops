@@ -1,0 +1,6 @@
+{
+  "name": "Python Calculator",
+  "description": "A simple Python CLI calculator script (calculator.py) with an interactive web preview and source viewer.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
